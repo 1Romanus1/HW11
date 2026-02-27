@@ -13,5 +13,6 @@ public class Main {
         System.out.println("До изменения: " + financier.getPublicationYear() + " Финансист");
         financier.setPublicationYear(2026);
         System.out.println("После изменения: " + financier.getPublicationYear() + " Финансист");
+        //
     }
 }
